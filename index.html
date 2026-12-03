@@ -838,6 +838,8 @@ const IMG_MAP={
   r21:'https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?w=600&q=80',
   r22:'https://images.unsplash.com/photo-1639024471283-03518883512d?w=600&q=80',
   r23:'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80',
+  r24:'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80',
+  r25:'https://images.unsplash.com/photo-1639024471283-03518883512d?w=600&q=80',
 };
 
 // ZACH'S PROFILE: No spicy, mild lactose intolerance (cheese OK, no yogurt/milk)
@@ -1181,6 +1183,18 @@ const REMAKES = [
      ingredients:[{qty:"1",item:"Pre-made whole wheat pizza dough or naan bases"},{qty:"½ cup",item:"Marinara sauce (mild)"},{qty:"¾ cup",item:"Part-skim mozzarella (lower lactose, use conservatively)"},{qty:"6 strips",item:"Turkey bacon, pre-cooked and chopped"},{qty:"1 cup",item:"Pineapple chunks, well-drained"},{qty:"½",item:"Red onion, thinly sliced"},{qty:"1 tsp",item:"Garlic powder"}],
      steps:["Preheat oven 450°F (or use pizza stone if you have one).","Roll or stretch dough. Brush with olive oil, sprinkle garlic powder.","Spread mild marinara — not too thick.","Add mozzarella conservatively (less than you think).","Top with turkey bacon, pineapple, red onion.","Bake 12–15 min until crust is golden and cheese is bubbly."],
      notes:"Part-skim mozzarella has less lactose than full-fat — use a moderate amount. Turkey bacon instead of regular saves fat. Pineapple on pizza is correct and you should never apologize for it."},
+    {id:"r24",name:"Protein Flatbread Pizza",imgKey:"r24",emoji:"🍕",
+     inspired:"Pepperoni pizza, 3 slices ~900 cal, 36g P",
+     cal:460,protein:50,carbs:36,fat:13,origCal:900,origPro:36,prepTime:"5 min",cookTime:"8 min",servings:1,
+     ingredients:[{qty:"1",item:"High-protein flatbread (or 1 large low-carb tortilla)"},{qty:"¼ cup",item:"Marinara sauce (mild)"},{qty:"⅓ cup (35 g)",item:"Part-skim mozzarella"},{qty:"20 slices",item:"Turkey pepperoni (check it's not the spicy kind)"},{qty:"3 oz",item:"Cooked chicken breast, chopped (leftover or rotisserie)"},{qty:"pinch",item:"Garlic powder + Italian seasoning"}],
+     steps:["Air fry the bare flatbread 375°F 2 min so the crust crisps.","Spread marinara, leave a thin edge.","Mozzarella, then chicken and turkey pepperoni on top.","Garlic powder + Italian seasoning.","Air fry 375°F 5–6 min until the cheese bubbles and the edges brown."],
+     notes:"The 15-minute pizza night. Most of the protein is the chicken, so don't skip it. Two flatbreads if it's a big training day. Labels vary a lot between flatbread brands — check calories and protein on yours."},
+    {id:"r25",name:"Pizza Fries",imgKey:"r25",emoji:"🍟",
+     inspired:"Pizzeria pizza fries ~1,100 cal, 30g P",
+     cal:640,protein:42,carbs:66,fat:16,origCal:1100,origPro:30,prepTime:"10 min",cookTime:"22 min",servings:1,
+     ingredients:[{qty:"1 large",item:"Russet potato, cut into wedges"},{qty:"1 tsp",item:"Olive oil"},{qty:"¼ cup",item:"Marinara sauce (mild)"},{qty:"⅓ cup (35 g)",item:"Part-skim mozzarella"},{qty:"15 slices",item:"Turkey pepperoni"},{qty:"3 oz",item:"Cooked chicken breast, chopped"},{qty:"to taste",item:"Salt, garlic powder, Italian seasoning"}],
+     steps:["Toss wedges with oil, salt, garlic powder.","Air fry 400°F 15–18 min, shake halfway.","Pile in a small oven-safe dish or on foil: fries, marinara, chicken, mozzarella, pepperoni.","Back in the air fryer 375°F 2–3 min to melt.","Italian seasoning on top."],
+     notes:"Comfort food that still fits a cut. Same base as the Cheeseburger & Fries Meal fries. No red pepper flakes — the garlic and Italian seasoning carry it."},
   ]},
 ];
 
@@ -1220,6 +1234,8 @@ const INGREDIENT_DB = {
   31:[{item:"96/4 lean ground beef",qty:4,unit:"oz",cat:"Protein"},{item:"Center cut bacon",qty:1.25,unit:"slices",cat:"Protein"},{item:"Onion",qty:0.25,unit:"",cat:"Vegetables"},{item:"Carrots",qty:0.25,unit:"cups diced",cat:"Vegetables"},{item:"Bell peppers (mixed)",qty:0.5,unit:"",cat:"Vegetables"},{item:"Tomato paste",qty:6,unit:"g",cat:"Spices & Sauces"},{item:"Low fat marinara",qty:0.25,unit:"cups",cat:"Spices & Sauces"},{item:"Part skim mozzarella",qty:21,unit:"g",cat:"Dairy"},{item:"Potatoes",qty:0.44,unit:"lbs",cat:"Grains & Carbs"},{item:"Parmesan",qty:2,unit:"g",cat:"Dairy"}],
   32:[{item:"96/4 lean ground beef",qty:5.3,unit:"oz",cat:"Protein"},{item:"MILD taco seasoning",qty:0.33,unit:"packet",cat:"Spices & Sauces"},{item:"Hawaiian rolls",qty:2,unit:"rolls",cat:"Grains & Carbs"},{item:"2% Mexican cheese blend",qty:17,unit:"g",cat:"Dairy"},{item:"Light Laughing Cow wedges",qty:0.67,unit:"",cat:"Dairy"},{item:"Chicken broth",qty:0.11,unit:"cups",cat:"Spices & Sauces"},{item:"Avocado",qty:0.17,unit:"",cat:"Oils & Fats"},{item:"Lime",qty:0.17,unit:"",cat:"Fruits"}],
   33:[{item:"Chuck roast (trimmed)",qty:0.42,unit:"lbs",cat:"Protein"},{item:"Yukon gold potatoes",qty:0.25,unit:"lbs",cat:"Grains & Carbs"},{item:"Carrots",qty:0.67,unit:"",cat:"Vegetables"},{item:"Celery",qty:0.5,unit:"stalks",cat:"Vegetables"},{item:"Yellow onion",qty:0.17,unit:"",cat:"Vegetables"},{item:"Garlic",qty:0.67,unit:"cloves",cat:"Vegetables"},{item:"Beef broth (low sodium)",qty:0.5,unit:"cups",cat:"Spices & Sauces"},{item:"Tomato paste",qty:0.33,unit:"tbsp",cat:"Spices & Sauces"},{item:"Worcestershire sauce",qty:0.33,unit:"tbsp",cat:"Spices & Sauces"},{item:"Frozen peas",qty:0.17,unit:"cups",cat:"Vegetables"},{item:"Cornstarch",qty:0.33,unit:"tbsp",cat:"Spices & Sauces"}],
+  r24:[{item:"High-protein flatbread",qty:1,unit:"",cat:"Grains & Carbs"},{item:"Marinara sauce (mild)",qty:0.25,unit:"cups",cat:"Spices & Sauces"},{item:"Part skim mozzarella",qty:35,unit:"g",cat:"Dairy"},{item:"Turkey pepperoni",qty:20,unit:"slices",cat:"Protein"},{item:"Chicken breast",qty:0.2,unit:"lbs",cat:"Protein"}],
+  r25:[{item:"Russet potatoes",qty:0.6,unit:"lbs",cat:"Grains & Carbs"},{item:"Olive oil",qty:0.33,unit:"tbsp",cat:"Oils & Fats"},{item:"Marinara sauce (mild)",qty:0.25,unit:"cups",cat:"Spices & Sauces"},{item:"Part skim mozzarella",qty:35,unit:"g",cat:"Dairy"},{item:"Turkey pepperoni",qty:15,unit:"slices",cat:"Protein"},{item:"Chicken breast",qty:0.2,unit:"lbs",cat:"Protein"}],
 };
 
 
